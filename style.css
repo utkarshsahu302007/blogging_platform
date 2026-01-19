@@ -1,0 +1,92 @@
+style.css
+
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+  margin: 0;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* ===== INPUT FIELDS ===== */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+textarea {
+  height: 160px;
+}
+
+/* ===== BUTTONS ===== */
+button, .btn {
+  background: #3498db;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background: #2980b9;
+}
+
+/* ===== BLOG LIST CONTAINER ===== */
+#blogList {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* Individual blog card */
+#blogList div {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* Blog title in list */
+#blogList h3 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+#blogList a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#blogList a:hover {
+  text-decoration: underline;
+}
+
+/* ===== VIEW PAGE ===== */
+#blogTitle {
+  text-align: center;
+  color: #2c3e50;
+}
+
+#blogContent {
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
